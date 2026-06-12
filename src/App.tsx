@@ -2,6 +2,7 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
+import { TitleBar } from './components/TitleBar'
 import './App.css'
 
 function App() {
@@ -9,7 +10,9 @@ function App() {
 
   return (
     <>
-      <section id="center">
+      <TitleBar />
+      <div className="main-content">
+        <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
@@ -112,9 +115,9 @@ function App() {
           </ul>
         </div>
       </section>
-
       <div className="ticks"></div>
       <section id="spacer"></section>
+      </div>
     </>
   )
 }
